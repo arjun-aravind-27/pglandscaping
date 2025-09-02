@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paul’s General Landscaping | Miami Landscapers (Demo)</title>
+  <meta name="description" content="Miami-based landscaping & lawn care. Fast quotes, reliable work: mowing, cleanups, tree trimming, irrigation, sod, mulch/rock. Call (786) 873-8496." />
+  <meta property="og:title" content="Paul’s General Landscaping | Miami Landscapers" />
+  <meta property="og:description" content="Fast quotes. Reliable work. Serving Greater Miami. Call (786) 873-8496." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="theme-color" content="#0b6b3a" />
+  <style>
+    :root{
+      --green:#0b6b3a;--green-2:#0e7f45;--dark:#0a1a12;--light:#f6fbf8;--muted:#5b6b62;--accent:#ffd166;
+      --radius:18px;--shadow:0 10px 24px rgba(0,0,0,.08), 0 2px 6px rgba(0,0,0,.06)
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Apple Color Emoji","Segoe UI Emoji";color:#0a2016;background:#ffffff;display:flex;flex-direction:column;min-height:100vh}
+    header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #eef2ef}
+    main{flex:1}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--dark)}
+    .logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--green),#14a164);display:grid;place-items:center;color:#fff;font-weight:800;box-shadow:var(--shadow)}
+    .brand span{font-weight:800;letter-spacing:0.2px}
+    .nav .cta{display:flex;gap:10px}
+    .btn{appearance:none;border:none;border-radius:14px;padding:12px 16px;font-weight:700;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+    .btn.primary{background:var(--green);color:#fff}
+    .btn.primary:hover{background:var(--green-2);transform:translateY(-1px)}
+    .btn.ghost{background:#eef6f1;color:var(--green)}
+    .btn.ghost:hover{filter:brightness(.98)}
+    .hero{padding:56px 0 24px;background:linear-gradient(180deg,#f7fff9,#ffffff)}
+    .hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+    .badge{display:inline-flex;align-items:center;gap:8px;background:#0b6b3a12;color:var(--green);padding:8px 12px;border-radius:999px;font-weight:700;font-size:13px}
+    h1{font-size:42px;line-height:1.08;margin:14px 0 10px}
+    .lead{font-size:18px;color:#254236}
+    .hero-card{background:#fff;border:1px solid #e8eee9;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+    .grid{display:grid;gap:18px}
+    .grid.services{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .card{background:#fff;border:1px solid #edf3ee;border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+    .card h4{margin:0 0 6px}
+    .muted{color:var(--muted)}
+    section{padding:36px 0}
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .gallery img{width:100%;height:220px;object-fit:cover;border-radius:14px}
+    .checks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .check{display:flex;gap:8px;align-items:flex-start}
+    .check svg{flex:0 0 auto}
+    .check div strong{display:block}
+    .cta-bar{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1px solid #e6eee9;display:none}
+    .cta-bar .container{display:flex;gap:10px;justify-content:space-between;padding:12px 20px}
+    footer{background:#0b1e16;color:#d7e4dc;padding:26px 0;margin-top:40px}
+    footer a{color:#d7e4dc}
+    .cols{display:grid;grid-template-columns:1.3fr .7fr;gap:24px}
+    input,select,textarea{width:100%;padding:12px 14px;border:1px solid #e3ebe5;border-radius:12px;font:inherit}
+    form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    form .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    form button{width:100%}
+    .pill{background:#0b6b3a10;color:var(--green);padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700}
+    .badge-demo{background:#fff3cd;color:#7a5b00;border:1px dashed #f6d98e}
+    .table{width:100%;border-collapse:separate;border-spacing:0 8px}
+    .table td{background:#f8fbf9;padding:12px 14px;border-radius:10px}
+    @media (max-width: 900px){
+      .hero .wrap{grid-template-columns:1fr}
+      .grid.services{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .cols{grid-template-columns:1fr}
+      .cta-bar{display:block}
+      header{position:relative}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Paul’s General Landscaping (PGL)",
+    "image": "https://images.unsplash.com/photo-1498654200943-1088dd4438ae?auto=format&fit=crop&w=1600&q=60",
+    "telephone": "+1-786-873-8496",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Miami","Coral Gables","Doral","Kendall","Hialeah"],
+    "sameAs": [
+      "https://www.instagram.com/miamilandscaper",
+      "https://www.facebook.com/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="PGL Home">
+        <div class="logo" aria-hidden="true">P</div>
+        <span>Paul’s General Landscaping</span>
+      </a>
+      <div class="cta">
+        <a class="btn ghost" href="https://wa.me/17868738496" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn primary" href="tel:+17868738496">Call (786) 873‑8496</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container wrap">
+        <div>
+          <span class="badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Miami • Since 2016</span>
+          <h1>Reliable Landscaping & Lawn Care in Miami</h1>
+          <p class="lead">Weekly mowing, cleanups, tree trimming, irrigation fixes, sod installs, mulch & rock — done right and on time. Get a same‑day quote and scheduling.</p>
+          <div style="display:flex;gap:10px;margin:16px 0 0">
+            <a class="btn primary" href="#quote">Get a Free Quote</a>
+            <a class="btn ghost" href="#services">View Services</a>
+          </div>
+          <div style="display:flex;gap:10px;margin:14px 0 0;align-items:center">
+            <span class="pill">Licensed & Insured</span>
+            <span class="pill">English & Spanish</span>
+            <span class="pill badge-demo">DEMO SITE</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="grid services" aria-label="Quick services">
+            <div class="card"><h4>Mowing</h4><div class="muted">Weekly/bi‑weekly</div></div>
+            <div class="card"><h4>Cleanups</h4><div class="muted">Storm & seasonal</div></div>
+            <div class="card"><h4>Tree Trimming</h4><div class="muted">Palms & hedges</div></div>
+            <div class="card"><h4>Irrigation</h4><div class="muted">Leaks & timers</div></div>
+          </div>
+          <table class="table" style="margin-top:12px">
+            <tr><td>Service area: Miami • Coral Gables • Doral • Kendall • Hialeah</td></tr>
+            <tr><td>Hours: Mon–Sat 7am–6pm</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-title">
+          <h2 style="margin:0">Services</h2>
+          <a class="btn ghost" href="#quote">Quick Quote</a>
+        </div>
+        <div class="grid services">
+          <div class="card"><h4>Lawn Mowing</h4><p class="muted">Edging, trimming, blowing every visit.</p></div>
+          <div class="card"><h4>Landscape Design</h4><p class="muted">Beds, plants, rock, lighting.</p></div>
+          <div class="card"><h4>Tree & Hedge Trimming</h4><p class="muted">Palms, hedges, shaping & hauling.</p></div>
+          <div class="card"><h4>Irrigation Repair</h4><p class="muted">Sprinklers, valves, timers, leaks.</p></div>
+          <div class="card"><h4>Mulch & Rock</h4><p class="muted">Delivery & installation.</p></div>
+          <div class="card"><h4>Sod Installation</h4><p class="muted">St. Augustine, Bermuda, Zoysia.</p></div>
+          <div class="card"><h4>Cleanups & Hauling</h4><p class="muted">Storm & seasonal debris removal.</p></div>
+          <div class="card"><h4>Pressure Washing</h4><p class="muted">Driveways, patios, walkways.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-title"><h2 style="margin:0">Recent Work</h2><span class="muted">Before/after gallery</span></div>
+        <div class="gallery" aria-label="Project photos">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=60" alt="Freshly cut lawn"/>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1469796466635-455ede028aca?auto=format&fit=crop&w=1200&q=60" alt="Palm tree trimming"/>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=60" alt="Landscape bed with mulch"/>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1508873696983-2dfd5898f375?auto=format&fit=crop&w=1200&q=60" alt="Stone pathway"/>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1468824357306-a439d58ccb1c?auto=format&fit=crop&w=1200&q=60" alt="Sod installation"/>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1518730500237-f3f45a293b73?auto=format&fit=crop&w=1200&q=60" alt="Tidy hedges"/>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container cols">
+        <div>
+          <h2 style="margin:0 0 10px">Why homeowners pick PGL</h2>
+          <div class="checks">
+            <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Fast quotes</strong><div class="muted">Text photos, get pricing same‑day.</div></div></div>
+            <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>On‑time & tidy</strong><div class="muted">We show up, clean up, and communicate.</div></div></div>
+            <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Local & insured</strong><div class="muted">Serving Greater Miami since 2016.</div></div></div>
+          </div>
+          <div class="card" style="margin-top:14px">
+            <h4 style="margin:0 0 6px">What customers say</h4>
+            <p class="muted" style="margin:0">“Paul and team were fast and professional. Our palms look amazing and they cleaned everything before leaving.” — <strong>Maria G., Coral Gables</strong></p>
+          </div>
+        </div>
+        <div id="quote">
+          <h2 style="margin:0 0 10px">Get a Free Quote</h2>
+          <form action="https://formspree.io/f/your-id" method="POST" onsubmit="alert('Demo site — form action not connected.');return false;" aria-label="Quote form">
+            <div class="row">
+              <div><label for="name" class="muted">Name</label><input id="name" name="name" required/></div>
+              <div><label for="phone" class="muted">Phone</label><input id="phone" name="phone" placeholder="(786) 123‑4567" required/></div>
+            </div>
+            <div class="row">
+              <div><label for="email" class="muted">Email (optional)</label><input id="email" type="email" name="email" placeholder="you@email.com"/></div>
+              <div><label for="city" class="muted">City</label><input id="city" name="city" placeholder="Miami"/></div>
+            </div>
+            <div class="row3">
+              <div><label for="service" class="muted">Service</label>
+                <select id="service" name="service">
+                  <option>Lawn Mowing</option>
+                  <option>Cleanups</option>
+                  <option>Tree / Hedge Trimming</option>
+                  <option>Irrigation Repair</option>
+                  <option>Mulch / Rock</option>
+                  <option>Sod Installation</option>
+                  <option>Pressure Washing</option>
+                </select>
+              </div>
+              <div><label for="timeline" class="muted">Timeline</label>
+                <select id="timeline" name="timeline">
+                  <option>ASAP</option>
+                  <option>This week</option>
+                  <option>Within 2 weeks</option>
+                  <option>Next month</option>
+                </select>
+              </div>
+              <div><label for="budget" class="muted">Budget</label>
+                <select id="budget" name="budget">
+                  <option>Under $250</option>
+                  <option>$250–$500</option>
+                  <option>$500–$1,000</option>
+                  <option>$1,000+</option>
+                </select>
+              </div>
+            </div>
+            <div style="margin-top:12px"><label for="msg" class="muted">Project details</label><textarea id="msg" name="message" rows="4" placeholder="Tell us about your yard and what you need…"></textarea></div>
+            <div style="display:flex;gap:10px;margin-top:14px">
+              <button class="btn primary" type="submit">Request Quote</button>
+              <a class="btn ghost" href="sms:+17868738496?body=Hi%20PGL%2C%20I%27d%20like%20a%20quote">Text Photos</a>
+            </div>
+            <p class="muted" style="font-size:12px;margin-top:8px">By sending, you agree to be contacted by phone/text. Standard rates apply. (Demo only.)</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="cta-bar" aria-hidden="false">
+    <div class="container">
+      <a class="btn ghost" href="https://wa.me/17868738496" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn primary" href="tel:+17868738496">Call (786) 873‑8496</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>© 2025 Paul’s General Landscaping. All rights reserved. <span class="pill" style="margin-left:8px">Demo</span></div>
+      <div style="display:flex;gap:12px">
+        <a href="https://www.instagram.com/miamilandscaper" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/17868738496" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="tel:+17868738496">Call</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
